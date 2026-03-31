@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>03 - Variáveis, tipos e escopo</title>
+</head>
+<body>
+    <h1>Variáveis, tipos e escopo</h1>
+    <br>
+    <h2>O que é uma variável?</h2>
+        <p>Espaço nomeado na memória do computador usado para armazenar, recuperar e modificar dados. Ex: números, textos</p>
+        <br>
+    <h2>como declarar variável em JavaScript?</h2>
+        <p>Usamps trÊs: var idade = 18; let cidade = "São Paulo"; const pi = 3.14;</p>
+        <br>
+    <h2>diferença entre var, let e const</h2>
+        <p>VAR: Pode ser redeclarada e alterada, e é a mais antiga.</p>
+        <p>LET: mais moderno, pode ser alterada mas não redeclarada no mesmo bloco.</p>
+        <p>CONST: Não pode ser alterado nem redeclarado, também é moderno.</p>
+        <br>
+    <h2>quando cada uma pode ser usada?</h2>
+        <p>LET: Quando ovalor poder mudar.</p>
+        <p>CONST: Quando o valor não pode mudar.</p>
+        <p>VAR: Use em qualquer momento mas pode causar erros.</p>
+        <br>
+    <h2>o que é escopo global?</h2>
+        <p>Escopo global é a região onde variáveis, funções e/ou objetos declarados. Podendo ser acessada de qualquer lugar do código.</p>
+        <br>
+    <h2>o que é escopo de função?</h2>
+        <p>Escopo de função são variáveis declaradas dentro de uma função, e podem ser acessadas somente lá. </p>
+        <br>
+    <h2>o que é escopo de bloco?</h2>
+        <p>Escopo de bloco é mais restrito ainda, sendo delimitados por chaves {}. (Exemplo comuns: while, for, if)</p>
+        <br>
+    
+    <h1>Exemplos:</h1>
+        <h2>VAR:</h2>
+        <p>var nome = "murilo";</p>
+        <p>console.log(nome);</p>
+        <br>
+        <h2>LET</h2>
+        <p>let y = 20;</p>
+        <br>
+        <h2>CONST</h2>
+        <p>const x = 3.33 </p>
+        <br>
+        <h2>VARIÁVEL FORA DO BLOCO</h2>
+        <p>var nome= "tiago"</p>
+        <p>if(nome = "tiago"){console.log(true);}</p>
+        <br>
+        <h2>VÁRIAVEL NÃO ACESSADA FORA DO BLOCO</h2>
+        <p>if(true){ let nome = "murilo";} console.log(nome); -> false</p>
+        <br>
+        <h2>VARIÁVEL FORA DO ESCOPO</h2>
+        <p>function teste(){ var nome = "sapo"; console.log(nome);} teste();</p>
+        <p>Não consegue chamar o nome, pois a variável foi criado dentro da função</p>
+    
+    <script src="script.js"></script>
+</body>
+</html>
